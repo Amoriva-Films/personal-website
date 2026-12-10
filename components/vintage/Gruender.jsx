@@ -150,10 +150,10 @@ export default function Gruender({ ausfuehrlich = false }) {
         .gruender-strauss { position: absolute; right: 3%; top: 50%; width: clamp(240px, 28vw, 420px); aspect-ratio: 4 / 5; transform: translateY(-50%) rotate(6deg); color: var(--khaki); opacity: .16; }
         .gruender-raster { position: relative; display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: clamp(32px, 4vw, 64px); align-items: center; max-width: 1300px; }
         .gruender-collage { position: relative; height: clamp(480px, 50vw, 740px); }
-        .gruender-collage .gruender-rahmen { position: absolute; width: 40%; }
-        .gruender-rahmen--0 { left: 0; top: 2%; --r: -3deg; }
-        .gruender-rahmen--1 { left: 30%; top: 40%; z-index: 2; --r: 1.5deg; }
-        .gruender-rahmen--2 { right: 0; top: 0; --r: 3deg; }
+        /* Zwei Fotos (seit 10.12.2026): links oben, rechts versetzt darunter, leicht ueberlappend */
+        .gruender-collage .gruender-rahmen { position: absolute; width: 50%; }
+        .gruender-rahmen--0 { left: 2%; top: 4%; --r: -3deg; }
+        .gruender-rahmen--1 { right: 2%; top: 28%; z-index: 2; --r: 2deg; }
         .gruender-text { position: relative; }
         .gruender-titel { text-transform: none; letter-spacing: .01em; font-size: var(--v-h2); line-height: 1.08; margin-bottom: clamp(22px, 2.4vw, 30px); }
         .gruender-person { margin-bottom: 20px; max-width: 52ch; }
@@ -195,7 +195,7 @@ export default function Gruender({ ausfuehrlich = false }) {
         .gruender-plakat--unten .plakat-name span { display: block; }
         .gruender-plakat--unten .plakat-foto { position: relative; grid-column: 1; grid-row: 1 / span 3; align-self: start; }
         .gruender-plakat--unten .plakat-text { grid-column: 2; grid-row: 3; margin-top: 0; padding-top: 16px; }
-        /* Kati: gespiegelt. Foto rechts, Name zweizeilig links, die Kamera in ihrer
+        /* Variante rechts (derzeit ungenutzt): gespiegelt. Foto rechts, Name zweizeilig links, die Kamera in ihrer
            Hand zeigt in den Namen; Text unter dem Namen */
         .gruender-plakat--rechts {
           --nf: clamp(44px, 6.2vw, 90px); padding-top: calc(var(--nf) * .55);
@@ -206,7 +206,7 @@ export default function Gruender({ ausfuehrlich = false }) {
         .gruender-plakat--rechts .plakat-name span { display: block; }
         .gruender-plakat--rechts .plakat-foto { grid-column: 2; grid-row: 1 / span 2; align-self: end; }
         .gruender-plakat--rechts .plakat-text { grid-column: 1; grid-row: 2; margin-top: 0; padding-top: 22px; padding-bottom: 8px; }
-        /* Handy (Nevio 28.10.2026: Fotos fehlten, bei Kati war alles verschoben).
+        /* Handy (Nevio 28.10.2026: Fotos fehlten, bei einem Plakat war alles verschoben).
            Alle drei gleich: Name gross und blass oben, die Person steht davor und
            verdeckt den unteren Teil des Namens, darunter der Text ueber die volle
            Breite. Alle Gitter-Positionen vom Desktop zuruecksetzen. */
@@ -218,7 +218,7 @@ export default function Gruender({ ausfuehrlich = false }) {
           .gruender-plakat .plakat-foto { position: relative; z-index: 1; width: 68%; max-width: 280px; margin: calc(var(--nf) * -.95) auto 0; }
           /* Alle drei mit demselben Abstand Kopf zu Name wie bei Danilo (Nevio
              28.10.2026). Die Koepfe sitzen in den freigestellten Fotos verschieden
-             hoch (oberste Kante: Danilo 16,9 %, Kati 29,6 %, Nevio 8,9 % der
+             hoch (oberste Kante: Danilo 16,9 %, Nevio 8,9 % der
              Bildhoehe), das gleicht der Versatz aus. Fotohoehe = 4/3 der Breite. */
           .gruender-plakat--rechts .plakat-foto { margin-top: calc(var(--nf) * -.95 - .169 * min(68%, 280px)); }
           .gruender-plakat--unten .plakat-foto { margin-top: calc(var(--nf) * -.95 + .107 * min(68%, 280px)); }
@@ -229,7 +229,7 @@ export default function Gruender({ ausfuehrlich = false }) {
 
         @media (max-width: 900px) {
           .gruender-raster { grid-template-columns: minmax(0, 1fr); }
-          .gruender-collage { height: auto; display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; padding-top: 24px; }
+          .gruender-collage { height: auto; display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; padding-top: 24px; max-width: 560px; margin-inline: auto; width: 100%; }
           .gruender-collage .gruender-rahmen { position: relative; width: auto; left: auto; right: auto; top: auto; bottom: auto; }
           .gruender-zeile, .gruender-zeile:nth-child(even) { grid-template-columns: 1fr; }
           .gruender-zeile:nth-child(even) .gruender-rahmen { order: 0; }

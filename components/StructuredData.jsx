@@ -68,10 +68,6 @@ export default function StructuredData() {
           { '@type': 'Person', name: 'Nevio Mastrogiorgio', jobTitle: 'Founder, Beratung und kreative Leitung' },
           { '@type': 'Person', name: 'Danilo Buonafede', jobTitle: 'Co Founder, Cinégraphie und Bildgestaltung' },
         ],
-        // Kati gehoert seit 2026 zum Team (Fotografie), fehlte hier bisher
-        employee: [
-          { '@type': 'Person', name: 'Katharina Hieb', jobTitle: 'Hochzeitsfotografie' },
-        ],
         knowsLanguage: ['de', 'en'],
         /* Die Adresse hier stand als "amoriva.films" mit Punkt drin -
            das Konto heisst aber "amorivafilms" ohne. Google konnte die

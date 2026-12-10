@@ -237,22 +237,7 @@ export const gruender = {
       ],
       bild: '/images/danilo-v3.webp',
     },
-    {
-      // Entwurf (Nevio 23.10.2026: "denk dir erstmal irgendeinen Text aus"), noch nicht bestätigt.
-      // Katharina macht die Bilder von Amoriva und steht in der Mitte zwischen den Gründern.
-      name: 'Katharina Hieb',
-      bio: 'Katharina fotografiert, was sie bewegt, und das ist fast alles: Menschen, Orte, Licht, Alltag und Feiern. Genau dieser weite Blick macht ihre Bilder lebendig. Sie arbeitet eng mit uns zusammen und hält fest, wie Amoriva aussieht und sich anfühlt.',
-      // Langfassung nur fuer Ueber uns (Nevio 26.10.2026, freigegeben); die Startseite nutzt bio
-      // Wie Danilo und Nevio, dritte Anordnung: Foto rechts, Name und Text links,
-      // Katis Kamera zeigt in den Namen (Nevio 26.10.2026)
-      plakat: 'rechts',
-      freigestellt: '/images/kati-frei.png',
-      bioLang: [
-        'Kati fotografiert in ganz unterschiedlichen Bereichen, und genau diese Vielfalt bringt sie mit auf eure Hochzeit. Sie hält sich an kein festes Schema und entdeckt Motive oft dort, wo andere einfach vorbeilaufen. So entstehen Fotos mit einem Look, der so einzigartig ist wie eure Hochzeit.',
-        'Für uns war Kati das letzte Puzzleteil. Mit ihr bekommt ihr Film und Fotos aus einem Team, das sich kennt und aufeinander eingespielt ist. Sie arbeitet mit einer Leidenschaft, die ansteckt, und hat ein Auge für Details, das man nicht lernen kann. Spätestens wenn ihr eure Bilder zum ersten Mal durchblättert, werdet ihr das sehen.',
-      ],
-      bild: '/images/katharina-hieb-v2.jpg',
-    },
+    // Kati ist seit 10.12.2026 nicht mehr im Team (Danilo)
     {
       name: 'Nevio Mastrogiorgio',
       bio: 'Nevio steht genauso hinter der Kamera wie Danilo und ist vom ersten Gespräch an für euch da. Mit seiner ruhigen und klaren Art sorgt er dafür, dass ihr euch am Tag selbst sicher und vollkommen aufgehoben fühlt.',
@@ -305,7 +290,7 @@ export const seiteUeberUns = {
   label: 'Amoriva Films',
   titel: 'Über *uns*',
   // Gemaltes Team-Bild (Figma-KI, 26.10.2026), Kopf im gleichen Aufbau wie Fragen
-  bild: { src: '/images/vintage/team-unterwegs.jpg', alt: 'Gemaltes Bild: Danilo, Kati und Nevio gehen in der Ferne durch ein Feld in der Toskana' },
+  bild: { src: '/images/vintage/team-unterwegs.jpg', alt: 'Gemaltes Bild: unser Team geht in der Ferne durch ein Feld in der Toskana' },
   // Danilo, Runde 7: "Ich moechte jetzt ueber Amoriva, wofuer wir stehen."
   // Junges Team, Mediengestaltung, italienisch, neues Vintage, und das
   // Gegenteil von teuer, unzuverlaessig und stoerend.
@@ -407,7 +392,7 @@ export const seiteLeistungen = {
     { titel: 'Film und Foto aus einer Hand', text: 'Ein Team, ein Look, ein Ansprechpartner', preis: 'auf Anfrage' },
   ],
   // Preiskarte wie die Menuekarte eines alten Grandhotels (Preiskarte.jsx)
-  preiseKarte: { kopf: 'Amoriva Films · Wolfsburg', titel: 'Preiskarte', saison: 'Saison 2026 · 2027', gruss: 'Danilo, Kati & Nevio' },
+  preiseKarte: { kopf: 'Amoriva Films · Wolfsburg', titel: 'Preiskarte', saison: 'Saison 2026 · 2027', gruss: 'Danilo & Nevio' },
   preiseHinweis: 'Alle Preise sind Startpreise. Was euer Tag genau kostet, hängt vom Aufwand ab: wie viele Stunden wir da sind, wie lang euer Film wird und ob ihr ihn dokumentarisch oder gescriptet mit gespielten Szenen möchtet. Das besprechen wir offen, bevor ihr bucht.',
   angebotZeile: 'Euer Angebot',
   angebotTitel: 'Wovon euer Angebot *abhängt.*',
