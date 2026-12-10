@@ -364,7 +364,7 @@ export const seiteFragen = {
   // Anfragen, Kennenlernen, der Tag, das Ergebnis. Neu: Zeitpunkt, Kennenlernen,
   // Teamgroesse, Kamerascheu, Filmlaenge/Musik, Ausfall.
   liste: [
-    { frage: 'Was kostet ein Hochzeitsfilm bei euch?', antwort: 'Ein Hochzeitsfilm beginnt bei uns ab 1.000 €, Hochzeitsfotografie für den ganzen Tag ab 850 € und Fotos im Standesamt ab 250 €. Was euer Tag genau kostet, hängt vom Aufwand ab: wie viele Stunden wir da sein sollen, wie lang euer Film wird und ob ihr ihn dokumentarisch oder gescriptet mit gespielten Szenen möchtet. Nach einem kurzen Gespräch bekommt ihr ein Angebot, das genau zu euch passt.' },
+    { frage: 'Was kostet ein Hochzeitsfilm bei euch?', antwort: 'Ein Hochzeitsfilm für den ganzen Tag beginnt bei uns ab 2.400 €, Hochzeitsfotografie für den ganzen Tag ab 2.200 € und Fotos im Standesamt ab 580 €. Was euer Tag genau kostet, hängt vom Aufwand ab: wie viele Stunden wir da sein sollen, wie lang euer Film wird und ob ihr ihn dokumentarisch oder gescriptet mit gespielten Szenen möchtet. Nach einem kurzen Gespräch bekommt ihr ein Angebot, das genau zu euch passt.' },
     { frage: 'Wie früh sollten wir anfragen?', antwort: 'Am besten, sobald Datum und Location feststehen. Weil wir die Zahl unserer Hochzeiten bewusst begrenzt halten, sind beliebte Samstage im Sommer oft früh vergeben. Kurzfristig lohnt sich eine Anfrage trotzdem, manchmal ist genau euer Termin noch frei.' },
     { frage: 'Gibt es einen Vertrag und wie läuft die Bezahlung ab?', antwort: 'Ja. Nach der Anfrage erhaltet ihr von uns ein schriftliches Angebot und einen Vertrag. Eine Anzahlung sichert euren Termin. Den Restbetrag zahlt ihr nach der Hochzeit. Alles wird offen und transparent im Vorfeld besprochen.' },
     { frage: 'Lernen wir euch vor der Hochzeit kennen?', antwort: 'Ja, und zwar jeden, der an eurem Tag filmt oder fotografiert. Wir treffen uns persönlich oder per Video, ganz ohne Verkaufsgespräch. Ihr sollt wissen, mit wem ihr den wichtigsten Tag verbringt, und wir wollen wissen, was euch als Paar ausmacht.' },
@@ -383,7 +383,7 @@ export const seiteFragen = {
 // (Nevio 28.10.2026, siehe preise). Pakete und Ablauf kommen aus
 // leistungen.pakete und prozess.schritte.
 export const seiteLeistungen = {
-  meta: { titel: 'Leistungen: Hochzeitsfilm & Fotografie', text: 'Hochzeitsfilm ab 1.000 €, Hochzeitsfotografie ab 850 €, Standesamt ab 250 €: was in jedem Paket steckt, wovon euer Angebot abhängt und wie der Ablauf ist. Aus Wolfsburg, europaweit.' },
+  meta: { titel: 'Leistungen: Hochzeitsfilm & Fotografie', text: 'Hochzeitsfilm ab 2.400 €, Hochzeitsfotografie ab 2.200 €, Standesamt ab 580 €: was in jedem Paket steckt, wovon euer Angebot abhängt und wie der Ablauf ist. Aus Wolfsburg, europaweit.' },
   label: 'Leistungen',
   titel: 'Film, Foto oder *beides.*',
   // Weiterfuehrender Link je Paket (gleiche Reihenfolge wie leistungen.pakete)
@@ -400,9 +400,9 @@ export const seiteLeistungen = {
   preiseZeile: 'Preise',
   preiseTitel: 'Womit ihr *rechnen* könnt.',
   preise: [
-    { titel: 'Hochzeitsfilm', text: 'Begleitung eures Tages mit Film in Cinégraphie', preis: 'ab 1.000 €', ab: 1000 },
-    { titel: 'Hochzeitsfotografie, ganzer Tag', text: 'Vom Getting Ready bis zum Tanz', preis: 'ab 850 €', ab: 850 },
-    { titel: 'Fotos im Standesamt', text: 'Eure standesamtliche Trauung in Bildern', preis: 'ab 250 €', ab: 250 },
+    { titel: 'Hochzeitsfilm', text: 'Begleitung eures Tages mit Film in Cinégraphie', preis: 'ab 2.400 €', ab: 2400 },
+    { titel: 'Hochzeitsfotografie, ganzer Tag', text: 'Vom Getting Ready bis zum Tanz', preis: 'ab 2.200 €', ab: 2200 },
+    { titel: 'Fotos im Standesamt', text: 'Eure standesamtliche Trauung in Bildern', preis: 'ab 580 €', ab: 580 },
     { titel: 'Fotos für ein paar Stunden', text: 'Zum Beispiel Trauung und Paarshooting', preis: 'auf Anfrage' },
     { titel: 'Film und Foto aus einer Hand', text: 'Ein Team, ein Look, ein Ansprechpartner', preis: 'auf Anfrage' },
   ],
@@ -430,15 +430,15 @@ export const seiteLeistungen = {
 export const seiteFotografWolfsburg = {
   meta: {
     titel: 'Hochzeitsfotograf in Wolfsburg',
-    text: 'Hochzeitsfotograf in Wolfsburg: Fine-Art-Hochzeitsfotos vom Getting Ready bis zum ersten Tanz, ganzer Tag ab 850 €, Standesamt ab 250 €. Film auf Wunsch aus demselben Team.',
+    text: 'Hochzeitsfotograf in Wolfsburg: Fine-Art-Hochzeitsfotos vom Getting Ready bis zum ersten Tanz, ganzer Tag ab 2.200 €, Standesamt ab 580 €. Film auf Wunsch aus demselben Team.',
   },
   label: 'Hochzeitsfotograf Wolfsburg',
   titel: 'Hochzeitsfotograf in *Wolfsburg.*',
-  einleitung: 'Wir sind Amoriva, ein junges Team aus Wolfsburg, und fotografieren Hochzeiten im Fine-Art-Stil: warm, zeitlos, mit einem Hauch Vintage. Den ganzen Tag begleiten wir euch ab 850 €, die standesamtliche Trauung ab 250 €, und wer zu den Fotos noch einen Film möchte, bekommt ihn vom selben Team.',
+  einleitung: 'Wir sind Amoriva, ein junges Team aus Wolfsburg, und fotografieren Hochzeiten im Fine-Art-Stil: warm, zeitlos, mit einem Hauch Vintage. Den ganzen Tag begleiten wir euch ab 2.200 €, die standesamtliche Trauung ab 580 €, und wer zu den Fotos noch einen Film möchte, bekommt ihn vom selben Team.',
   fakten: [
     // Eckdaten: kurze Marke oben, Wert darunter (Nevio 29.10.2026: "cleaner")
-    { text: 'Ganzer Tag', wert: 'ab 850 €' },
-    { text: 'Standesamt', wert: 'ab 250 €' },
+    { text: 'Ganzer Tag', wert: 'ab 2.200 €' },
+    { text: 'Standesamt', wert: 'ab 580 €' },
     { text: 'Fertig in', wert: '3–6 Wochen' },
     { text: 'Dazu buchbar', wert: 'Hochzeitsfilm' },
   ],
@@ -475,8 +475,8 @@ export const seiteFotografWolfsburg = {
   umgebung: 'Genauso fotografieren wir in Braunschweig, Gifhorn, Wolfenbüttel, Helmstedt, Hannover und Celle, und für eure Hochzeit reisen wir auch durch ganz Europa.',
   fragenTitel: 'Häufige Fragen zum Hochzeitsfotografen in *Wolfsburg.*',
   fragen: [
-    { frage: 'Was kostet ein Hochzeitsfotograf in Wolfsburg bei euch?', antwort: 'Für den ganzen Tag ab 850 €, für die standesamtliche Trauung ab 250 €. Wenn ihr nur ein paar Stunden braucht, zum Beispiel Trauung und Paarshooting, machen wir euch ein Angebot. Der genaue Preis hängt davon ab, wie lange wir dabei sein sollen und was ihr euch wünscht.' },
-    { frage: 'Fotografiert ihr auch nur das Standesamt?', antwort: 'Ja. Viele Paare heiraten erst standesamtlich im kleinen Kreis und feiern später. Für die Trauung im Standesamt mit ein paar Bildern davor und danach beginnen wir ab 250 €.' },
+    { frage: 'Was kostet ein Hochzeitsfotograf in Wolfsburg bei euch?', antwort: 'Für den ganzen Tag ab 2.200 €, für die standesamtliche Trauung ab 580 €. Wenn ihr nur ein paar Stunden braucht, zum Beispiel Trauung und Paarshooting, machen wir euch ein Angebot. Der genaue Preis hängt davon ab, wie lange wir dabei sein sollen und was ihr euch wünscht.' },
+    { frage: 'Fotografiert ihr auch nur das Standesamt?', antwort: 'Ja. Viele Paare heiraten erst standesamtlich im kleinen Kreis und feiern später. Für die Trauung im Standesamt mit ein paar Bildern davor und danach beginnen wir ab 580 €.' },
     { frage: 'Kommt ihr auch nach Braunschweig, Gifhorn oder Hannover?', antwort: 'Ja, Wolfsburg ist nur unser Zuhause. Wir fotografieren in ganz Niedersachsen und reisen für Hochzeiten durch ganz Europa. Die Anreise sprechen wir vorher offen mit euch ab.' },
     { frage: 'Können wir zu den Fotos auch einen Hochzeitsfilm buchen?', antwort: 'Ja, Film und Fotos kommen bei uns aus einem Team. Ihr habt einen Ansprechpartner, und Bilder und Film passen im Look zusammen, statt dass zwei Anbieter nebeneinander arbeiten.' },
     { frage: 'Wann sollten wir anfragen?', antwort: 'Sobald Datum und Location feststehen. Beliebte Samstage im Sommer sind oft früh vergeben, eine kurzfristige Anfrage lohnt sich aber trotzdem.' },
@@ -492,14 +492,14 @@ export const seiteFotografWolfsburg = {
 export const seiteVideoWolfsburg = {
   meta: {
     titel: 'Hochzeitsvideo in Wolfsburg',
-    text: 'Hochzeitsvideo in Wolfsburg: euer Hochzeitsfilm in Cinégraphie ab 1.000 €, 3 bis 12 Minuten lang, dokumentarisch oder mit Drehbuch, fertig in 6 bis 8 Wochen.',
+    text: 'Hochzeitsvideo in Wolfsburg: euer Hochzeitsfilm in Cinégraphie ab 2.400 €, 3 bis 12 Minuten lang, dokumentarisch oder mit Drehbuch, fertig in 6 bis 8 Wochen.',
   },
   label: 'Hochzeitsvideo Wolfsburg',
   titel: 'Hochzeitsvideo in *Wolfsburg.*',
-  einleitung: 'Wir sind Amoriva, ein junges Team aus Wolfsburg, und machen aus eurem Hochzeitsvideo einen Film, der sich anfühlt wie Kino. Euer Hauptfilm ist 3 bis 12 Minuten lang, und nach sechs bis acht Wochen liegt er in eurer privaten Online-Galerie. Los geht es ab 1.000 €, und wer zum Film noch Fotos möchte, bekommt sie vom selben Team.',
+  einleitung: 'Wir sind Amoriva, ein junges Team aus Wolfsburg, und machen aus eurem Hochzeitsvideo einen Film, der sich anfühlt wie Kino. Euer Hauptfilm ist 3 bis 12 Minuten lang, und nach sechs bis acht Wochen liegt er in eurer privaten Online-Galerie. Los geht es ab 2.400 €, und wer zum Film noch Fotos möchte, bekommt sie vom selben Team.',
   fakten: [
     // Eckdaten: kurze Marke oben, Wert darunter (Nevio 29.10.2026: "cleaner")
-    { text: 'Preis', wert: 'ab 1.000 €' },
+    { text: 'Preis', wert: 'ab 2.400 €' },
     { text: 'Hauptfilm', wert: '3–12 Minuten' },
     { text: 'Fertig in', wert: '6–8 Wochen' },
     { text: 'Dazu buchbar', wert: 'Fotos' },
@@ -551,11 +551,11 @@ export const seiteVideoWolfsburg = {
   umgebung: 'Wir filmen in Wolfsburg, Braunschweig, Gifhorn, Wolfenbüttel, Helmstedt, Hannover und Celle, und für eure Hochzeit reisen wir durch ganz Europa.',
   fragenTitel: 'Häufige Fragen zum Hochzeitsvideo in *Wolfsburg.*',
   fragen: [
-    { frage: 'Was kostet ein Hochzeitsvideo in Wolfsburg bei euch?', antwort: 'Euer Hochzeitsvideo beginnt bei 1.000 €. Was es genau kostet, hängt vom Aufwand ab: wie viele Stunden wir filmen, wie lang euer Film wird und ob ihr ihn dokumentarisch oder gescriptet möchtet. Nach einem kurzen Gespräch bekommt ihr ein Angebot, das genau zu eurem Tag passt.' },
+    { frage: 'Was kostet ein Hochzeitsvideo in Wolfsburg bei euch?', antwort: 'Euer Hochzeitsvideo für den ganzen Tag beginnt bei 2.400 €. Was es genau kostet, hängt vom Aufwand ab: wie viele Stunden wir filmen, wie lang euer Film wird und ob ihr ihn dokumentarisch oder gescriptet möchtet. Nach einem kurzen Gespräch bekommt ihr ein Angebot, das genau zu eurem Tag passt.' },
     { frage: 'Wie lang wird unser Hochzeitsvideo?', antwort: 'Der Hauptfilm ist zwischen 3 und 12 Minuten lang. Die Länge legen wir vorher mit euch fest, je nachdem, wie viel von eurem Tag ihr im Film sehen wollt.' },
     { frage: 'Hochzeitsfilm oder Hochzeitsvideo, was ist der Unterschied?', antwort: 'Im Alltag meinen beide Wörter dasselbe. Wenn wir von Hochzeitsfilm sprechen, meinen wir aber mehr als ein Video, das den Tag einfach mitschneidet: Wir drehen in Cinégraphie, mit Licht und Musik wie im Kino, und schneiden euren Tag zu einem Film, der eure Geschichte erzählt.' },
     { frage: 'Dokumentarisch oder gescriptet, was passt zu uns?', antwort: 'Wenn ihr euren Tag einfach erleben wollt, ist dokumentarisch richtig, und wir halten uns im Hintergrund. Habt ihr Lust auf eine Idee, die über den Tag hinausgeht, zum Beispiel eine kleine Geschichte, wie ihr euch kennengelernt habt, drehen wir dafür ein paar gescriptete Szenen. Das besprechen wir beim Kennenlernen.' },
-    { frage: 'Können wir zum Hochzeitsvideo auch Fotos buchen?', antwort: 'Ja, Film und Fotos kommen bei uns aus einem Team. Ihr habt einen Ansprechpartner, und Bilder und Film passen im Look zusammen. Fotos für den ganzen Tag beginnen bei 850 €.' },
+    { frage: 'Können wir zum Hochzeitsvideo auch Fotos buchen?', antwort: 'Ja, Film und Fotos kommen bei uns aus einem Team. Ihr habt einen Ansprechpartner, und Bilder und Film passen im Look zusammen. Fotos für den ganzen Tag beginnen bei 2.200 €.' },
   ],
   abschlussTitel: 'Erzählt uns von *eurem* Tag.',
   abschluss: 'Schreibt uns Datum und Ort eurer Hochzeit. Wir melden uns persönlich und sagen euch ehrlich, ob wir an dem Tag noch frei sind.',

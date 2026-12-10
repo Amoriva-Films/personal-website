@@ -103,9 +103,9 @@ export default function Page() {
         Damit ihr eine Orientierung habt, hier unsere Startpreise:
       </p>
       <ul>
-        <li><strong>Hochzeitsfilm:</strong> ab 1.000 €</li>
-        <li><strong>Hochzeitsfotografie, ganzer Tag:</strong> ab 850 €</li>
-        <li><strong>Fotos im Standesamt:</strong> ab 250 €</li>
+        <li><strong>Hochzeitsfilm, ganzer Tag:</strong> ab 2.400 €</li>
+        <li><strong>Hochzeitsfotografie, ganzer Tag:</strong> ab 2.200 €</li>
+        <li><strong>Fotos im Standesamt:</strong> ab 580 €</li>
         <li><strong>Fotos für ein paar Stunden:</strong> auf Anfrage</li>
         <li><strong>Film und Foto aus einer Hand:</strong> auf Anfrage</li>
       </ul>

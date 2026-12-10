@@ -43,7 +43,7 @@ const ld = [
       { '@type': 'City', name: 'Hannover' },
       { '@type': 'State', name: 'Niedersachsen' },
     ],
-    offers: { '@type': 'Offer', name: 'Hochzeitsvideo', priceSpecification: { '@type': 'PriceSpecification', minPrice: 1000, priceCurrency: 'EUR' } },
+    offers: { '@type': 'Offer', name: 'Hochzeitsvideo', priceSpecification: { '@type': 'PriceSpecification', minPrice: 2400, priceCurrency: 'EUR' } },
   },
   {
     '@context': 'https://schema.org',

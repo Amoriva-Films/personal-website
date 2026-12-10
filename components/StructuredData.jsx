@@ -30,7 +30,7 @@ export default function StructuredData() {
         geo: { '@type': 'GeoCoordinates', latitude: 52.4083, longitude: 10.9333 },
         // Ein echtes Foto statt der Wortmarke (das Logo steht unter logo)
         image: ['https://amoriva-films.de/images/og-image.jpg', 'https://amoriva-films.de/images/kuss-seifenblasen.jpg'],
-        priceRange: 'ab 250 €',
+        priceRange: 'ab 580 €',
         logo: {
           '@type': 'ImageObject',
           url: 'https://amoriva-films.de/brand/wortmarke-gruen-v2.png',
@@ -58,9 +58,9 @@ export default function StructuredData() {
           name: 'Leistungen',
           url: 'https://amoriva-films.de/leistungen',
           itemListElement: [
-            { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Hochzeitsfilm', description: 'Hauptfilm in Cinégraphie, 3 bis 12 Minuten, Begleitung vom Morgen bis zum Abend, Lieferung in 6 bis 8 Wochen.' }, priceSpecification: { '@type': 'PriceSpecification', minPrice: 1000, priceCurrency: 'EUR' } },
-            { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Hochzeitsfotografie, ganzer Tag', description: 'Fine-Art-Fotografie vom Getting Ready bis zum ersten Tanz, private Online-Galerie, Lieferung in 3 bis 6 Wochen.' }, priceSpecification: { '@type': 'PriceSpecification', minPrice: 850, priceCurrency: 'EUR' } },
-            { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Fotos im Standesamt', description: 'Fotos der standesamtlichen Trauung.' }, priceSpecification: { '@type': 'PriceSpecification', minPrice: 250, priceCurrency: 'EUR' } },
+            { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Hochzeitsfilm', description: 'Hauptfilm in Cinégraphie, 3 bis 12 Minuten, Begleitung vom Morgen bis zum Abend, Lieferung in 6 bis 8 Wochen.' }, priceSpecification: { '@type': 'PriceSpecification', minPrice: 2400, priceCurrency: 'EUR' } },
+            { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Hochzeitsfotografie, ganzer Tag', description: 'Fine-Art-Fotografie vom Getting Ready bis zum ersten Tanz, private Online-Galerie, Lieferung in 3 bis 6 Wochen.' }, priceSpecification: { '@type': 'PriceSpecification', minPrice: 2200, priceCurrency: 'EUR' } },
+            { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Fotos im Standesamt', description: 'Fotos der standesamtlichen Trauung.' }, priceSpecification: { '@type': 'PriceSpecification', minPrice: 580, priceCurrency: 'EUR' } },
             { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Film und Foto aus einer Hand', description: 'Hochzeitsfilm und Hochzeitsfotografie aus einem Team, ein Look, ein Ansprechpartner. Preis auf Anfrage.' } },
           ],
         },
