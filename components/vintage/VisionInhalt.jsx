@@ -3,6 +3,7 @@
 import Image from 'next/image';
 import { motion, useScroll, useTransform } from 'framer-motion';
 import { useEffect, useRef } from 'react';
+import Link from 'next/link';
 import Titel from './Titel';
 import YouTubeFilm from './YouTubeFilm';
 import { momente, seiteVision as s } from '@/content/texte';
@@ -83,8 +84,11 @@ export default function VisionInhalt() {
         <div className="v-bahn">
           <p className="v-label vision-label">{s.label}</p>
           <Titel text={s.titel} als="h1" className="v-titel vision-titel" />
-          <div className="v-rahmen vision-video">
-            <YouTubeFilm id={s.video.id} titel={s.video.titel} poster={s.video.poster} />
+          <div className="vision-film">
+            <div className="v-rahmen vision-video">
+              <YouTubeFilm id={s.video.id} titel={s.video.titel} poster={s.video.poster} />
+            </div>
+            <p className="vision-notiz">{s.video.notiz} <Link href="/anfrage" className="vision-notiz-link">Anfrage</Link></p>
           </div>
           <p className="vision-video-unter">{s.video.unter}</p>
         </div>
@@ -127,8 +131,25 @@ export default function VisionInhalt() {
         .vision-kopf { padding: calc(var(--v-kopf) + clamp(48px, 7vw, 100px)) 0 clamp(120px, 14vw, 200px); text-align: center; }
         .vision-label { margin: 0 0 20px; color: color-mix(in srgb, var(--ton) 75%, transparent); }
         .vision-titel { font-size: var(--v-titel); margin-bottom: clamp(40px, 5vw, 72px); }
+        .vision-film { position: relative; max-width: 1040px; margin-inline: auto; }
         .vision-video { max-width: 1040px; margin-inline: auto; }
         .vision-video .ytf { box-shadow: 0 30px 60px -28px rgba(0, 0, 0, .8); }
+        /* Notizzettel mit Klebestreifen, unten rechts ueber den Rahmen geklebt
+           (wie die Karteikarte auf der Startseite) */
+        .vision-notiz {
+          position: absolute; right: clamp(-28px, -2vw, -12px); bottom: clamp(-48px, -4vw, -28px); z-index: 3; margin: 0;
+          width: clamp(220px, 21vw, 270px); padding: 22px 20px 16px; rotate: 2.5deg; text-align: left;
+          background: #FBF8F1; box-shadow: 0 16px 28px -12px rgba(0, 0, 0, .55), 0 2px 5px rgba(0, 0, 0, .2);
+          font-family: var(--font-maschine), ui-monospace, monospace; font-size: 13.5px; line-height: 1.55; color: var(--tinte);
+        }
+        .vision-notiz::before {
+          content: ''; position: absolute; left: 50%; top: -11px; width: 78px; height: 22px; translate: -50% 0; rotate: -4deg;
+          background: rgba(222, 210, 182, .8); box-shadow: 0 1px 2px rgba(46, 43, 34, .15);
+        }
+        .vision-notiz-link { display: inline-block; margin-top: 6px; font-family: var(--font-text), system-ui, sans-serif; font-size: 11.5px; font-weight: 500; letter-spacing: .14em; text-transform: uppercase; color: var(--tinte); text-decoration: underline; text-underline-offset: 3px; }
+        @media (max-width: 760px) {
+          .vision-notiz { position: relative; right: auto; bottom: auto; width: auto; max-width: 330px; margin: 22px auto 0; rotate: 1deg; text-align: center; }
+        }
         .vision-video-unter { margin: clamp(30px, 3vw, 42px) 0 0; font-family: var(--font-text), system-ui, sans-serif; font-size: 12.5px; letter-spacing: .14em; text-transform: uppercase; color: color-mix(in srgb, var(--ton) 65%, transparent); }
         /* Anzeige: Spaltenbreite = Breite der Gegenlichtblende, die Spalte sitzt auf dem Objektiv */
         .vision-team-flaeche.v-abschnitt { padding-bottom: clamp(40px, 5vw, 72px); }

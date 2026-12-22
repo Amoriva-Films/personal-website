@@ -46,8 +46,8 @@ export default function YouTubeFilm({ id, titel, poster }) {
           border-style: solid; border-width: 11px 0 11px 18px; border-color: transparent transparent transparent #fff;
         }
         .ytf-hinweis {
-          position: absolute; left: 0; right: 0; bottom: 14px; z-index: 1; text-align: center;
-          font-family: var(--font-text), system-ui, sans-serif; font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: rgba(255, 255, 255, .7);
+          position: absolute; left: 0; right: 0; bottom: 8px; z-index: 1; text-align: center;
+          font-family: var(--font-text), system-ui, sans-serif; font-size: 8.5px; letter-spacing: .08em; color: rgba(255, 255, 255, .5);
           text-shadow: 0 1px 3px rgba(0, 0, 0, .6);
         }
         @media (hover: hover) {
