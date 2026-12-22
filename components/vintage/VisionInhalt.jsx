@@ -4,6 +4,7 @@ import Image from 'next/image';
 import { motion, useScroll, useTransform } from 'framer-motion';
 import { useEffect, useRef } from 'react';
 import Titel from './Titel';
+import YouTubeFilm from './YouTubeFilm';
 import { momente, seiteVision as s } from '@/content/texte';
 
 /* Vision. Board: "Vielleicht Platzhalter fuer ein Video, das da
@@ -83,10 +84,9 @@ export default function VisionInhalt() {
           <p className="v-label vision-label">{s.label}</p>
           <Titel text={s.titel} als="h1" className="v-titel vision-titel" />
           <div className="v-rahmen vision-video">
-            <div className="v-rahmen-bild vision-platz">
-              <span className="v-label">{s.video}</span>
-            </div>
+            <YouTubeFilm id={s.video.id} titel={s.video.titel} poster={s.video.poster} />
           </div>
+          <p className="vision-video-unter">{s.video.unter}</p>
         </div>
       </section>
 
@@ -128,7 +128,8 @@ export default function VisionInhalt() {
         .vision-label { margin: 0 0 20px; color: color-mix(in srgb, var(--ton) 75%, transparent); }
         .vision-titel { font-size: var(--v-titel); margin-bottom: clamp(40px, 5vw, 72px); }
         .vision-video { max-width: 1040px; margin-inline: auto; }
-        .vision-platz { aspect-ratio: 16 / 9; display: flex; align-items: center; justify-content: center; color: color-mix(in srgb, var(--ton) 70%, transparent); background: var(--ton-akzent); }
+        .vision-video .ytf { box-shadow: 0 30px 60px -28px rgba(0, 0, 0, .8); }
+        .vision-video-unter { margin: clamp(30px, 3vw, 42px) 0 0; font-family: var(--font-text), system-ui, sans-serif; font-size: 12.5px; letter-spacing: .14em; text-transform: uppercase; color: color-mix(in srgb, var(--ton) 65%, transparent); }
         /* Anzeige: Spaltenbreite = Breite der Gegenlichtblende, die Spalte sitzt auf dem Objektiv */
         .vision-team-flaeche.v-abschnitt { padding-bottom: clamp(40px, 5vw, 72px); }
         .vision-anzeige { --kamera: min(84vw, 480px); display: flex; flex-direction: column; align-items: center; }

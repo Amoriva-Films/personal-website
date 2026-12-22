@@ -84,6 +84,12 @@ export default function Datenschutz() {
           <p>
             Diese Website setzt <strong>gar keine Cookies</strong> &mdash; weder zur Analyse noch für Werbung, und auch keine technisch notwendigen. Ebenso wird nichts im Speicher deines Browsers abgelegt. Es sind keine Zähldienste, keine Werbenetzwerke und keine Schaltflächen sozialer Netzwerke eingebunden. Die Schriften liegen auf unserem eigenen Server, es wird also auch dafür keine Verbindung zu Dritten aufgebaut. Deshalb gibt es auf dieser Seite auch kein Zustimmungsfenster: Es gibt nichts, dem du zustimmen müsstest.
           </p>
+          <p>
+            Eine Ausnahme ist das Video auf der Seite „Vision“, das auf <strong>YouTube</strong> liegt (Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland). Wir binden es im erweiterten Datenschutzmodus (youtube-nocookie.com) ein, und zwar erst, wenn du auf Abspielen klickst. Vorher wird keine Verbindung zu YouTube aufgebaut. Mit dem Klick willigst du ein, dass YouTube das Video lädt; dabei werden unter anderem deine IP-Adresse und technische Daten an Google übertragen, und YouTube kann Cookies oder ähnliche Techniken einsetzen. Rechtsgrundlage ist deine Einwilligung (Art. 6 Abs. 1 lit. a DSGVO). Weitere Informationen findest du in der{' '}
+            <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">
+              Datenschutzerklärung von Google
+            </a>.
+          </p>
         </RechtAbschnitt>
 
         <RechtAbschnitt titel="9. Deine Rechte">
@@ -117,7 +123,7 @@ export default function Datenschutz() {
 
         <RechtAbschnitt titel="12. Änderungen dieser Datenschutzerklärung">
           <p>
-            Wir behalten uns vor, diese Datenschutzerklärung bei Bedarf anzupassen, um sie stets den aktuellen rechtlichen Anforderungen entsprechend zu halten. Stand: November 2026.
+            Wir behalten uns vor, diese Datenschutzerklärung bei Bedarf anzupassen, um sie stets den aktuellen rechtlichen Anforderungen entsprechend zu halten. Stand: Dezember 2026.
           </p>
         </RechtAbschnitt>
     </RechtSeite>

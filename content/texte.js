@@ -321,7 +321,17 @@ export const seiteVision = {
   meta: { titel: 'Vision', text: 'Die Vision von Amoriva Films aus Wolfsburg: Hochzeitsfilm und Hochzeitsfotografie mit eigenem Look, für Paare in Niedersachsen, Deutschland und Südeuropa.' },
   label: 'Amoriva Films',
   titel: 'Unsere *Vision*',
-  video: '[VIDEO FOLGT: Vision-Film]',
+  // Film auf YouTube (Nevio 22.12.2026), ohne Ton hochgeladen: die Musik ist nur
+  // fuer den privaten Gebrauch lizenziert
+  video: {
+    id: 'GEOYsOZgyqg',
+    titel: 'Hochzeitsvideo Celine & Alex',
+    poster: '/images/vision-film-poster.jpg',
+    unter: 'Celine & Alex, 22.08.2026 · Hochzeitsvideo in Cinégraphie',
+    beschreibung: 'Hochzeitsvideo von Amoriva Films: Celine und Alex am 22. August 2026, gedreht in Cinégraphie, mit Schlossgarten, Getting Ready, Trauung unter freiem Himmel und Feier.',
+    dauer: 'PT6M55S',
+    hochgeladen: '2026-12-22',
+  },
   // Vision-Text (Nevio 26.10.2026 freigegeben): Fliesstext aus Sicht der Paare,
   // mit allen Vorteilen und Orten fuer Google
   absaetze: [
